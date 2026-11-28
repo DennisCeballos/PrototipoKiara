@@ -1,4 +1,4 @@
-# Mis Patitas — demo web
+# Mavi — demo web
 
 Next.js 15, React 19, TypeScript y Tailwind CSS 3. Requiere Node.js 20 o superior.
 
