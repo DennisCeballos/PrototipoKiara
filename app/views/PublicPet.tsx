@@ -3,9 +3,10 @@
 import { useState } from 'react';
 import { Heart, Phone, MessageCircle, MapPin, ArrowRight, X } from 'lucide-react';
 import type { Owner, Pet } from '../data';
-import Brand from '../components/Brand';
+
 import { VaccineTable, fields } from './Dashboard';
 import { Placeholder } from '../components/placeholder';
+import { Brand } from '../components/Brand';
 
 // Invitación flotante: enlace directo en escritorio y desplegable en móvil.
 function ProjectInvitation() {

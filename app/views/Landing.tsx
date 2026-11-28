@@ -4,7 +4,7 @@ import { PawPrint, ImagePlus, ArrowRight, ShieldCheck, Menu, X } from 'lucide-re
 import { FORM_URL } from '../data';
 
 import { Placeholder } from '../components/placeholder';
-import Brand from '../components/Brand';
+import { Brand } from '../components/Brand';
 
 
 function Invite() {

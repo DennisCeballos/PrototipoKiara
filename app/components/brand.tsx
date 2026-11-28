@@ -1,6 +1,6 @@
 import Image from 'next/image';
 
-export default function Brand() {
+export function Brand() {
     return (
         <a href="#/" className="flex items-center gap-2">
             <Image

@@ -6,7 +6,7 @@ import { initialOwners } from './data';
 import Landing from './views/Landing';
 import Dashboard from './views/Dashboard';
 import PublicPet from './views/PublicPet';
-import Brand from './components/Brand';
+import { Brand } from './components/Brand';
 
 export default function Page() {
     const [route, setRoute] = useState('/');
