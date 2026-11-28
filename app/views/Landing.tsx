@@ -2,10 +2,27 @@
 import { useState } from 'react';
 import { PawPrint, ImagePlus, ArrowRight, ShieldCheck, Menu, X } from 'lucide-react';
 import { FORM_URL } from '../data';
+import Image from 'next/image';
 
 import { Placeholder } from '../components/placeholder';
-import { Brand } from '../components/Brand';
 
+function Brand() {
+    return (
+        <a href="#/" className="flex items-center gap-2">
+            <Image
+                src="/images/MAVI_Logo.png"
+                alt="Mavi"
+                width={180}
+                height={60}
+                className="h-12 w-auto object-contain"
+                priority
+            />
+            <span className="text-xl font-bold">
+                Mavi
+            </span>
+        </a>
+    );
+}
 
 function Invite() {
     return FORM_URL ? <a className="btn" href={FORM_URL} target="_blank" rel="noreferrer">Quiero registrarme <ArrowRight size={17}/></a> : <button className="btn" onClick={() => alert('Formulario pendiente de configurar. Define NEXT_PUBLIC_FORM_URL en .env.local.')}>Quiero registrarme <ArrowRight size={17}/></button>;

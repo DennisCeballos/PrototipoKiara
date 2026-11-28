@@ -4,7 +4,26 @@ import { QRCodeSVG } from 'qrcode.react';
 import { PawPrint, ImagePlus, ArrowRight, UserRound, Home, Bell, Settings, LogOut, Stethoscope, ChevronLeft, X, ExternalLink, Copy, Plus, Eye, Power } from 'lucide-react';
 import type { Owner, Pet, Vaccine } from '../data';
 import { Placeholder } from '../components/placeholder';
-import { Brand } from '../components/Brand';
+import Image from 'next/image';
+
+
+function Brand() {
+    return (
+        <a href="#/" className="flex items-center gap-2">
+            <Image
+                src="/images/MAVI_Logo.png"
+                alt="Mavi"
+                width={180}
+                height={60}
+                className="h-12 w-auto object-contain"
+                priority
+            />
+            <span className="text-xl font-bold">
+                Mavi
+            </span>
+        </a>
+    );
+}
 
 const blankVaccine: Vaccine = { name: '', date: '', next: '', clinic: '' };
 export const fields: [

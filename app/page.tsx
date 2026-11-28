@@ -2,11 +2,29 @@
 
 import { useEffect, useState } from 'react';
 import { initialOwners } from './data';
+import Image from 'next/image';
 
 import Landing from './views/Landing';
 import Dashboard from './views/Dashboard';
 import PublicPet from './views/PublicPet';
-import { Brand } from './components/Brand';
+
+function Brand() {
+    return (
+        <a href="#/" className="flex items-center gap-2">
+            <Image
+                src="/images/MAVI_Logo.png"
+                alt="Mavi"
+                width={180}
+                height={60}
+                className="h-12 w-auto object-contain"
+                priority
+            />
+            <span className="text-xl font-bold">
+                Mavi
+            </span>
+        </a>
+    );
+}
 
 export default function Page() {
     const [route, setRoute] = useState('/');
