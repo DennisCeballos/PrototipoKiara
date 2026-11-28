@@ -6,7 +6,25 @@ import type { Owner, Pet } from '../data';
 
 import { VaccineTable, fields } from './Dashboard';
 import { Placeholder } from '../components/placeholder';
-import { Brand } from '../components/Brand';
+import Image from 'next/image';
+
+function Brand() {
+    return (
+        <a href="#/" className="flex items-center gap-2">
+            <Image
+                src="/images/MAVI_Logo.png"
+                alt="Mavi"
+                width={180}
+                height={60}
+                className="h-12 w-auto object-contain"
+                priority
+            />
+            <span className="text-xl font-bold">
+                Mavi
+            </span>
+        </a>
+    );
+}
 
 // Invitación flotante: enlace directo en escritorio y desplegable en móvil.
 function ProjectInvitation() {
