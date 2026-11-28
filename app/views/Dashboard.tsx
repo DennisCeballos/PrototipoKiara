@@ -3,8 +3,8 @@ import { useState } from 'react';
 import { QRCodeSVG } from 'qrcode.react';
 import { PawPrint, ImagePlus, ArrowRight, UserRound, Home, Bell, Settings, LogOut, Stethoscope, ChevronLeft, X, ExternalLink, Copy, Plus, Eye, Power } from 'lucide-react';
 import type { Owner, Pet, Vaccine } from '../data';
-import Brand from '../components/Brand';
 import { Placeholder } from '../components/placeholder';
+import Brand from '../components/Brand';
 const blankVaccine: Vaccine = { name: '', date: '', next: '', clinic: '' };
 export const fields: [
     keyof Pet,
